@@ -26,21 +26,21 @@ on the situation:
   vectors are not relevant on our platform.
 - We might take other actions not listed here, depending on the situation.
 
-## NixOS 26.11 (upcoming)
+## NixOS 26.11 (stable)
 
 This is the currently actively developed unstable NixOS release that receives timely
 security updates.
 
 We update our platform frequently to follow upstream development.
 
-## NixOS 26.05 (current)
+## NixOS 26.05 (sunsetting)
 
 This NixOS release is currently actively maintained and receives timely security update.
 
 We update our platform with security updates every week, but may update
 intermittently if high risk vulnerabilities become known.
 
-## NixOS 25.11 (old stable)
+## NixOS 25.11 (sunsetting)
 
 This NixOS release is currently actively maintained and receives timely security update.
 
@@ -49,7 +49,7 @@ intermittently if high risk vulnerabilities become known.
 
 ## NixOS 25.05 and older (unsupported)
 
-No security updates are provided. Customers are advised to update to NixOS 25.05 or 25.11
+No security updates are provided. Customers are advised to update to NixOS 26.05 or 26.11
 to receive security updates.
 
 ## Gentoo (retired)
